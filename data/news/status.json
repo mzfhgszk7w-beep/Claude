@@ -1,5 +1,5 @@
 {
-  "run": "2026-12-06T15:31:25.512Z",
+  "run": "2026-12-06T15:47:03.044Z",
   "feeds": [
     {
       "source": "Handelsblatt",
@@ -40,8 +40,8 @@
       "source": "Tagesschau",
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "ok": true,
-      "items": 57,
-      "added": 1
+      "items": 59,
+      "added": 4
     },
     {
       "source": "Tagesschau",
@@ -55,28 +55,28 @@
       "url": "https://www.spiegel.de/schlagzeilen/index.rss",
       "ok": true,
       "items": 30,
-      "added": 0
+      "added": 2
     },
     {
       "source": "FAZ",
       "url": "https://www.faz.net/rss/aktuell/",
       "ok": true,
       "items": 162,
-      "added": 3
+      "added": 0
     },
     {
       "source": "Zeit",
       "url": "https://newsfeed.zeit.de/index",
       "ok": true,
       "items": 15,
-      "added": 4
+      "added": 5
     },
     {
       "source": "n-tv",
       "url": "https://www.n-tv.de/rss",
       "ok": true,
       "items": 50,
-      "added": 1
+      "added": 2
     },
     {
       "source": "DW",
@@ -89,22 +89,22 @@
       "source": "The National",
       "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
       "ok": true,
-      "items": 96,
-      "added": 0
+      "items": 97,
+      "added": 1
     },
     {
       "source": "Gulf News",
       "url": "https://gulfnews.com/feed",
       "ok": true,
-      "items": 24,
-      "added": 3
+      "items": 23,
+      "added": 1
     },
     {
       "source": "Google News",
       "url": "https://news.google.com/rss/search?q=Dubai+OR+%22Abu+Dhabi%22+OR+UAE+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
       "ok": true,
       "items": 100,
-      "added": 16
+      "added": 21
     },
     {
       "source": "Google News",
@@ -115,8 +115,9 @@
     {
       "source": "Google News",
       "url": "https://news.google.com/rss/search?q=Dubai+OR+VAE+OR+Emirate+when:1d&hl=de&gl=DE&ceid=DE:de",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "items": 42,
+      "added": 0
     },
     {
       "source": "Al Jazeera",
@@ -185,14 +186,14 @@
       "url": "https://www.france24.com/en/rss",
       "ok": true,
       "items": 24,
-      "added": 0
+      "added": 2
     },
     {
       "source": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-all",
       "ok": true,
       "items": 149,
-      "added": 1
+      "added": 0
     },
     {
       "source": "BBC",
@@ -246,9 +247,8 @@
     {
       "source": "France 24",
       "url": "https://www.france24.com/en/africa/rss",
-      "ok": true,
-      "items": 30,
-      "added": 0
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "source": "France 24",
@@ -281,15 +281,16 @@
     {
       "source": "Google News",
       "url": "https://news.google.com/rss/search?q=site:apnews.com+world+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "items": 100,
+      "added": 10
     },
     {
       "source": "Google News",
       "url": "https://news.google.com/rss/search?q=%22Saudi+Arabia%22+OR+Riyadh+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
       "ok": true,
       "items": 100,
-      "added": 1
+      "added": 6
     },
     {
       "source": "Google News",
@@ -302,13 +303,14 @@
       "url": "https://news.google.com/rss/search?q=Oman+OR+Muscat+OR+Iraq+OR+Jordan+OR+Lebanon+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
       "ok": true,
       "items": 100,
-      "added": 3
+      "added": 2
     },
     {
       "source": "Google News",
       "url": "https://news.google.com/rss/search?q=Egypt+OR+Cairo+OR+Yemen+OR+Syria+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "items": 100,
+      "added": 8
     },
     {
       "source": "Federal Reserve",
@@ -356,7 +358,7 @@
       "url": "https://decrypt.co/feed",
       "ok": true,
       "items": 37,
-      "added": 1
+      "added": 0
     },
     {
       "source": "The Block",
@@ -377,14 +379,14 @@
       "url": "https://u.today/rss",
       "ok": true,
       "items": 92,
-      "added": 1
+      "added": 0
     },
     {
       "source": "Google News",
       "url": "https://news.google.com/rss/search?q=%22Shiba+Inu%22+OR+SHIB+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
       "ok": true,
-      "items": 43,
-      "added": 1
+      "items": 44,
+      "added": 2
     },
     {
       "source": "Google News",
@@ -396,15 +398,15 @@
     {
       "source": "Google News",
       "url": "https://news.google.com/rss/search?q=Krypto+OR+Bitcoin+Gesetz+OR+Regulierung+OR+BaFin+when:2d&hl=de&gl=DE&ceid=DE:de",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "items": 47,
+      "added": 1
     },
     {
       "source": "Google News",
       "url": "https://news.google.com/rss/search?q=%22Federal+Reserve%22+OR+FOMC+OR+%22Fed+chair%22+OR+Warsh+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
-      "ok": true,
-      "items": 64,
-      "added": 3
+      "ok": false,
+      "error": "HTTP 429"
     }
   ]
 }
