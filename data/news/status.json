@@ -1,5 +1,5 @@
 {
-  "run": "2026-12-23T20:44:33.512Z",
+  "run": "2026-12-23T21:00:09.661Z",
   "feeds": [
     {
       "source": "Handelsblatt",
@@ -68,7 +68,7 @@
       "url": "https://newsfeed.zeit.de/index",
       "ok": true,
       "items": 15,
-      "added": 4
+      "added": 0
     },
     {
       "source": "n-tv",
@@ -82,7 +82,7 @@
       "url": "https://rss.dw.com/xml/rss-de-all",
       "ok": true,
       "items": 76,
-      "added": 1
+      "added": 0
     },
     {
       "source": "The National",
@@ -103,7 +103,7 @@
       "url": "https://news.google.com/rss/search?q=Dubai+OR+%22Abu+Dhabi%22+OR+UAE+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
       "ok": true,
       "items": 100,
-      "added": 9
+      "added": 2
     },
     {
       "source": "Google News",
@@ -117,21 +117,21 @@
       "url": "https://news.google.com/rss/search?q=Dubai+OR+VAE+OR+Emirate+when:1d&hl=de&gl=DE&ceid=DE:de",
       "ok": true,
       "items": 36,
-      "added": 0
+      "added": 1
     },
     {
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
       "items": 25,
-      "added": 0
+      "added": 1
     },
     {
       "source": "BBC",
       "url": "https://feeds.bbci.co.uk/news/rss.xml",
       "ok": true,
       "items": 40,
-      "added": 0
+      "added": 1
     },
     {
       "source": "BBC",
@@ -166,14 +166,14 @@
       "url": "https://moxie.foxnews.com/google-publisher/latest.xml",
       "ok": true,
       "items": 25,
-      "added": 2
+      "added": 1
     },
     {
       "source": "Fox News",
       "url": "https://moxie.foxnews.com/google-publisher/world.xml",
       "ok": true,
       "items": 25,
-      "added": 0
+      "added": 1
     },
     {
       "source": "Guardian",
@@ -193,7 +193,7 @@
       "url": "https://rss.dw.com/rdf/rss-en-all",
       "ok": true,
       "items": 132,
-      "added": 1
+      "added": 0
     },
     {
       "source": "BBC",
@@ -254,16 +254,14 @@
     {
       "source": "France 24",
       "url": "https://www.france24.com/en/asia-pacific/rss",
-      "ok": true,
-      "items": 30,
-      "added": 0
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "source": "France 24",
       "url": "https://www.france24.com/en/americas/rss",
-      "ok": true,
-      "items": 30,
-      "added": 0
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "source": "France 24",
@@ -277,7 +275,7 @@
       "url": "https://news.google.com/rss/search?q=site:reuters.com+world+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
       "ok": true,
       "items": 100,
-      "added": 1
+      "added": 0
     },
     {
       "source": "Google News",
@@ -291,7 +289,7 @@
       "url": "https://news.google.com/rss/search?q=%22Saudi+Arabia%22+OR+Riyadh+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
       "ok": true,
       "items": 100,
-      "added": 2
+      "added": 3
     },
     {
       "source": "Google News",
@@ -305,7 +303,7 @@
       "url": "https://news.google.com/rss/search?q=Oman+OR+Muscat+OR+Iraq+OR+Jordan+OR+Lebanon+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
       "ok": true,
       "items": 100,
-      "added": 11
+      "added": 5
     },
     {
       "source": "Google News",
@@ -340,7 +338,7 @@
       "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
       "ok": true,
       "items": 10,
-      "added": 0
+      "added": 1
     },
     {
       "source": "CoinDesk",
@@ -380,36 +378,36 @@
       "source": "U.Today",
       "url": "https://u.today/rss",
       "ok": true,
-      "items": 94,
+      "items": 93,
       "added": 0
     },
     {
       "source": "Google News",
       "url": "https://news.google.com/rss/search?q=%22Shiba+Inu%22+OR+SHIB+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
       "ok": true,
-      "items": 85,
-      "added": 2
+      "items": 84,
+      "added": 0
     },
     {
       "source": "Google News",
       "url": "https://news.google.com/rss/search?q=crypto+regulation+OR+law+OR+bill+OR+ban+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
       "ok": true,
       "items": 100,
-      "added": 2
+      "added": 1
     },
     {
       "source": "Google News",
       "url": "https://news.google.com/rss/search?q=Krypto+OR+Bitcoin+Gesetz+OR+Regulierung+OR+BaFin+when:2d&hl=de&gl=DE&ceid=DE:de",
       "ok": true,
       "items": 48,
-      "added": 1
+      "added": 0
     },
     {
       "source": "Google News",
       "url": "https://news.google.com/rss/search?q=%22Federal+Reserve%22+OR+FOMC+OR+%22Fed+chair%22+OR+Warsh+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
       "ok": true,
-      "items": 72,
-      "added": 0
+      "items": 74,
+      "added": 3
     }
   ]
 }
